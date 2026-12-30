@@ -1,0 +1,85 @@
+Config:
+  sql:
+    type: 'sqlite'
+    host: ''
+    porta: 3306
+    database: 'lkits'
+    user: 'root'
+    pass: ''
+
+Kits:
+  PvP:
+    custom_name: '&cKit PvP'
+    display_item: IRON_SWORD
+    delay: 5
+    items:
+      - material: IRON_SWORD
+        quantity: 1
+        enchantments: null
+        name: null
+        lore: null
+      - material: GOLDEN_APPLE
+        quantity: 8
+        enchantments: null
+        name: '&eMaça douradinha'
+        lore: null
+  Vip:
+    custom_name: '&bKit VIP'
+    display_item: DIAMOND_CHESTPLATE
+    delay: 1440
+    items:
+      - material: DIAMOND_SWORD
+        quantity: 1
+        enchantments:
+          sharpness: 4
+          unbreaking: 3
+          fire_aspect: 1
+        name: '&bEspada &b&lVIP'
+        lore:
+          - '&7Item do kit VIP'
+      - material: DIAMOND_HELMET
+        quantity: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        name: '&bCapacete &b&lVIP'
+        lore:
+          - '&7Item do kit VIP'
+      - material: DIAMOND_CHESTPLATE
+        quantity: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        name: '&bPeitoral &b&lVIP'
+        lore:
+          - '&7Item do kit VIP'
+      - material: DIAMOND_LEGGINGS
+        quantity: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        name: '&bCalça &b&lVIP'
+        lore:
+          - '&7Item do kit VIP'
+      - material: DIAMOND_BOOTS
+        quantity: 1
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        name: '&bBota &b&lVIP'
+        lore:
+          - '&7Item do kit VIP'
+      - material: DIAMOND_PICKAXE
+        quantity: 1
+        enchantments:
+          efficiency: 5
+          fortune: 3
+          unbreaking: 3
+        name: '&bPicareta &b&lVIP'
+        lore:
+          - '&7Item do kit VIP'
+      - material: GOLDEN_APPLE
+        quantity: 32
+        enchantments: null
+        name: '&eMaça douradinha'
+        lore: null
