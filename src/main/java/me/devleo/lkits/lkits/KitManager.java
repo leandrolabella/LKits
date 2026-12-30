@@ -168,7 +168,7 @@ public class KitManager {
     }
 
     public static String formatTime(long millis) {
-        long seconds = (millis + 999) / 1000; // arredonda para cima
+        long seconds = (millis + 999) / 1000;
         long days = seconds / 86400;
         long hours = seconds % 86400 / 3600;
         long minutes = seconds % 3600 / 60;
